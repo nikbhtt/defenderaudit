@@ -1,0 +1,20 @@
+{
+  "AMServiceEnabled": true,
+  "AntivirusEnabled": true,
+  "AntispywareEnabled": true,
+  "RealTimeProtectionEnabled": false,
+  "BehaviorMonitorEnabled": true,
+  "IoavProtectionEnabled": true,
+  "OnAccessProtectionEnabled": true,
+  "IsTamperProtected": false,
+  "AMRunningMode": "Normal",
+  "AntivirusSignatureAge": 12,
+  "AntispywareSignatureAge": 0,
+  "AntivirusSignatureLastUpdated": "/Date(1796601600000)/",
+  "AntivirusSignatureVersion": "1.421.512.0",
+  "QuickScanAge": 19,
+  "FullScanAge": 12,
+  "DefenderSignaturesOutOfDate": true,
+  "ComputerState": 2,
+  "ComputerName": "RDP-JUMP-02"
+}

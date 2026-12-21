@@ -1,0 +1,22 @@
+{
+  "DisableRealtimeMonitoring": true,
+  "DisableBehaviorMonitoring": false,
+  "DisableIOAVProtection": false,
+  "DisableScriptScanning": false,
+  "DisableBlockAtFirstSeen": false,
+  "MAPSReporting": 0,
+  "SubmitSamplesConsent": 2,
+  "CloudBlockLevel": 2,
+  "CloudExtendedTimeout": 50,
+  "PUAProtection": 0,
+  "EnableNetworkProtection": 0,
+  "EnableControlledFolderAccess": 0,
+  "AttackSurfaceReductionRules_Ids": null,
+  "AttackSurfaceReductionRules_Actions": null,
+  "ExclusionPath": "D:\\",
+  "ExclusionExtension": null,
+  "ExclusionProcess": null,
+  "SignatureUpdateInterval": 4,
+  "ScanScheduleDay": 0,
+  "ScanScheduleQuickScanTime": "12:00:00"
+}
