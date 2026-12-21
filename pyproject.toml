@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "defenderaudit"
+version = "0.1.0"
+description = "Audit Microsoft Defender Antivirus settings exported from your own Windows endpoints: real-time protection, ASR rules, risky exclusions, tamper protection and signature age, scored per host and across the fleet"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Nikhil Bhatt"}]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+defenderaudit = "defenderaudit.cli:main"
+
+[tool.setuptools]
+packages = ["defenderaudit"]
